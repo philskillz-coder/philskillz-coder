@@ -1,8 +1,8 @@
 # Hello fellows 👋
 
 - 👋 Hi, I'm Phil
-- 👤 I'm a programming and military enthusiast passionate about expanding my horizons
-- 💼 I'm currently going to school and practicing for my future career at the german armed forces
+- 👤 I'm a programming and sports enthusiast passionate about expanding my horizons
+- 💼 I currently study computer science at SAP
 - 🌱 When outside, you'll find me hiking, climbing, and running in the mountains
 - 📫 How to reach me:
 
