@@ -81,4 +81,6 @@ No activity tracked
 -->
 
 <!--RECENT_ACTIVITY:start-->
+1. 💪 Opened PR [#1](undefined) in [philskillz-coder/Secret-Hitler-Online](https://github.com/philskillz-coder/Secret-Hitler-Online)<br>
+2. 🔱 Forked [philskillz-coder/Secret-Hitler-Online](https://github.com/philskillz-coder/Secret-Hitler-Online) from [ShrimpCryptid/Secret-Hitler-Online](https://github.com/ShrimpCryptid/Secret-Hitler-Online)<br>
 <!--RECENT_ACTIVITY:end-->
